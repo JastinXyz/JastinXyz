@@ -3,7 +3,7 @@
 Software Engineer · Web Development<br>
 Purwokerto, Indonesia
 
-Building production-ready web applications since 2020. I focus on writing clean, scalable code and shipping things that actually work.
+Product engineer working across backend, frontend and mobile, mostly in Go, TypeScript and PHP.
 
 #### Featured Projects
 
