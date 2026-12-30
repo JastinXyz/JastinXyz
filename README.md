@@ -7,7 +7,7 @@ Building production-ready web applications since 2020. I focus on writing clean,
 
 #### 🚀 Featured Projects
 
-- 🎮 **[Katla Discord](https://top.gg/bot/1089062830243856425)** · Indonesian word game Discord bot with Daily, Battle, and Time Attack modes · used in `900+` servers
+- 🎮 **[Katla Discord](https://top.gg/bot/1089062830243856425)** · Indonesian word game Discord bot with Daily, Battle, and Time Attack modes · used in `1,000+` servers
 - 🌐 **[discord-bot-landing-page-web](https://github.com/JastinXyz/discord-bot-landing-page-web)** · Free Discord bot landing page template
 - 💬 **[@mengkodingan/ckptw](https://github.com/Mengkodingan/ckptw)** · Framework to build powerful WhatsApp bots easily
 - 📦 **[s3-explorer](https://github.com/JastinXyz/s3-explorer)** · Modern open-source web file manager for S3-compatible storage
